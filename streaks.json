@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T13:55:40.750Z",
-  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/46151228361",
+  "generatedAt": "2026-11-29T01:48:17.191Z",
+  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/46212638985",
   "title": "MiniMax Code daily check-in results",
   "accounts": [
     {
@@ -8,8 +8,8 @@
       "name": "422 155",
       "label": "422 155",
       "status": "checked_in",
-      "streak": 15,
-      "lastCheckInDate": "2026-11-28",
+      "streak": 16,
+      "lastCheckInDate": "2026-11-29",
       "checkInDates": [
         "2026-11-14",
         "2026-11-15",
@@ -25,20 +25,21 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-11-29"
       ],
-      "currentPoints": 16000,
-      "remainingCredits": 16000,
-      "siteStreak": 1,
-      "finishedAt": "2026-11-28T13:55:08.992Z"
+      "currentPoints": 15400,
+      "remainingCredits": 15400,
+      "siteStreak": 2,
+      "finishedAt": "2026-11-29T01:48:04.619Z"
     },
     {
       "account": 2,
       "name": "leobunglee",
       "label": "leobunglee",
       "status": "checked_in",
-      "streak": 15,
-      "lastCheckInDate": "2026-11-28",
+      "streak": 16,
+      "lastCheckInDate": "2026-11-29",
       "checkInDates": [
         "2026-11-14",
         "2026-11-15",
@@ -54,12 +55,13 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-11-29"
       ],
-      "currentPoints": 8000,
-      "remainingCredits": 8000,
-      "siteStreak": 7,
-      "finishedAt": "2026-11-28T13:55:28.796Z"
+      "currentPoints": 8400,
+      "remainingCredits": 8400,
+      "siteStreak": 1,
+      "finishedAt": "2026-11-29T01:47:55.064Z"
     },
     {
       "account": 3,
@@ -469,8 +471,8 @@
   "streakSource": "recorded_check_ins",
   "summary": {
     "recorded": 33,
-    "max": 15,
+    "max": 16,
     "min": 0,
-    "average": 0.9
+    "average": 1
   }
 }
