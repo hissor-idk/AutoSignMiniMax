@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T12:07:12.529Z",
-  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/46871388964",
+  "generatedAt": "2026-12-02T19:16:55.964Z",
+  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/46946681201",
   "title": "MiniMax Code daily check-in results",
   "accounts": [
     {
@@ -8,8 +8,8 @@
       "name": "422 155",
       "label": "422 155",
       "status": "checked_in",
-      "streak": 19,
-      "lastCheckInDate": "2026-12-02",
+      "streak": 20,
+      "lastCheckInDate": "2026-12-03",
       "checkInDates": [
         "2026-11-14",
         "2026-11-15",
@@ -29,20 +29,21 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ],
       "currentPoints": 16000,
       "remainingCredits": 16000,
       "siteStreak": 5,
-      "finishedAt": "2026-12-02T12:02:09.894Z"
+      "finishedAt": "2026-12-02T19:16:29.246Z"
     },
     {
       "account": 2,
       "name": "leobunglee",
       "label": "leobunglee",
       "status": "checked_in",
-      "streak": 19,
-      "lastCheckInDate": "2026-12-02",
+      "streak": 20,
+      "lastCheckInDate": "2026-12-03",
       "checkInDates": [
         "2026-11-14",
         "2026-11-15",
@@ -62,12 +63,13 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ],
       "currentPoints": 10200,
       "remainingCredits": 10200,
       "siteStreak": 4,
-      "finishedAt": "2026-12-02T12:06:54.987Z"
+      "finishedAt": "2026-12-02T19:15:43.665Z"
     },
     {
       "account": 3,
@@ -477,7 +479,7 @@
   "streakSource": "recorded_check_ins",
   "summary": {
     "recorded": 33,
-    "max": 19,
+    "max": 20,
     "min": 0,
     "average": 1.2
   }
