@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T21:40:20.571Z",
-  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/47427027979",
+  "generatedAt": "2026-12-05T06:00:26.706Z",
+  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/47482026009",
   "title": "MiniMax Code daily check-in results",
   "accounts": [
     {
@@ -36,8 +36,8 @@
       ],
       "currentPoints": 16000,
       "remainingCredits": 16000,
-      "siteStreak": 7,
-      "finishedAt": "2026-12-04T21:39:30.925Z"
+      "siteStreak": 1,
+      "finishedAt": "2026-12-05T05:59:33.946Z"
     },
     {
       "account": 2,
@@ -70,10 +70,10 @@
         "2026-12-04",
         "2026-12-05"
       ],
-      "currentPoints": 11000,
-      "remainingCredits": 11000,
-      "siteStreak": 6,
-      "finishedAt": "2026-12-04T21:40:07.334Z"
+      "currentPoints": 12000,
+      "remainingCredits": 12000,
+      "siteStreak": 7,
+      "finishedAt": "2026-12-05T06:00:08.455Z"
     },
     {
       "account": 3,
