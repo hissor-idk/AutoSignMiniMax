@@ -32,11 +32,9 @@ jobs:
       - name: SSH SOCKS tunnel via remote box
         shell: bash
         run: |
-          set -u
+          set +e +o pipefail
           ssh -V
-          echo "--- remote whoami/ip ---"
-          timeout 40 ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ConnectTimeout=20 "$TMP_SSH_TARGET" 'uname -a; curl -s -m10 https://api.ipify.org; echo; curl -s -m10 https://ipinfo.io/org; echo' 2>&1 | tail -8; echo "rc=$?"
-          echo "--- verbose ---"; timeout 30 ssh -v -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ConnectTimeout=20 "$TMP_SSH_TARGET" 'echo HELLO' 2>&1 | grep -vE "debug1: (Reading|identity|Will attempt|Local version|kex|SSH2_MSG|expecting|Server host key|rekey|Remote: |load_hostkeys)" | sed 's/ibssh_[a-z0-9]*/ibssh_***/g' | tail -25 || true
+          echo "--- verbose ---"; timeout 30 ssh -v -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ConnectTimeout=20 "$TMP_SSH_TARGET" 'echo HELLO' < /dev/null 2>&1 | grep -vE "debug1: (Reading|identity|Will attempt|Local version|kex|SSH2_MSG|expecting|Server host key|rekey|Remote: |load_hostkeys)" | sed 's/ibssh_[a-z0-9]*/ibssh_***/g' | tail -40
           echo "--- tty ---"; timeout 20 ssh -tt -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=20 "$TMP_SSH_TARGET" 'echo HELLO; exit' < /dev/null 2>&1 | head -c 1500 || true
           nohup ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o ServerAliveInterval=15 -o ExitOnForwardFailure=yes -N -D 127.0.0.1:1080 "$TMP_SSH_TARGET" > ssh.log 2>&1 &
           sleep 8; tail -5 ssh.log | grep -v "Warning: Permanently" || true
