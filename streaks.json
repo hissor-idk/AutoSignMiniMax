@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T13:29:29.176Z",
-  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/48785054905",
+  "generatedAt": "2026-12-11T15:34:18.182Z",
+  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/48812068670",
   "title": "MiniMax Code daily check-in results",
   "accounts": [
     {
@@ -43,7 +43,7 @@
       "currentPoints": 14744.89,
       "remainingCredits": 14744.89,
       "siteStreak": null,
-      "finishedAt": "2026-12-11T13:27:49.278Z"
+      "finishedAt": "2026-12-11T15:31:16.302Z"
     },
     {
       "account": 2,
@@ -85,7 +85,7 @@
       "currentPoints": 14600,
       "remainingCredits": 14600,
       "siteStreak": null,
-      "finishedAt": "2026-12-11T13:27:55.580Z"
+      "finishedAt": "2026-12-11T15:31:20.919Z"
     },
     {
       "account": 3,
@@ -98,7 +98,7 @@
       "currentPoints": 400,
       "remainingCredits": 400,
       "siteStreak": null,
-      "finishedAt": "2026-12-11T13:27:52.719Z"
+      "finishedAt": "2026-12-11T15:31:45.190Z"
     },
     {
       "account": 4,
@@ -111,7 +111,7 @@
       "currentPoints": 0,
       "remainingCredits": 0,
       "siteStreak": null,
-      "finishedAt": "2026-12-11T13:27:58.232Z"
+      "finishedAt": "2026-12-11T15:31:58.974Z"
     },
     {
       "account": 5,
@@ -124,7 +124,7 @@
       "currentPoints": 400,
       "remainingCredits": 400,
       "siteStreak": null,
-      "finishedAt": "2026-12-11T13:28:07.549Z"
+      "finishedAt": "2026-12-11T15:31:40.631Z"
     },
     {
       "account": 6,
@@ -137,20 +137,20 @@
       "currentPoints": 400,
       "remainingCredits": 400,
       "siteStreak": null,
-      "finishedAt": "2026-12-11T13:28:44.967Z"
+      "finishedAt": "2026-12-11T15:31:40.851Z"
     },
     {
       "account": 7,
-      "name": "account-7",
-      "label": "account-7",
-      "status": "skipped",
+      "name": "skinny0204248032",
+      "label": "skinny0204248032",
+      "status": "failed",
       "streak": 0,
       "lastCheckInDate": null,
       "checkInDates": [],
-      "currentPoints": null,
-      "remainingCredits": null,
+      "currentPoints": 400,
+      "remainingCredits": 400,
       "siteStreak": null,
-      "finishedAt": null
+      "finishedAt": "2026-12-11T15:31:55.587Z"
     },
     {
       "account": 8,
@@ -163,7 +163,7 @@
       "currentPoints": 400,
       "remainingCredits": 400,
       "siteStreak": null,
-      "finishedAt": "2026-12-11T13:29:04.131Z"
+      "finishedAt": "2026-12-11T15:34:04.881Z"
     },
     {
       "account": 9,
