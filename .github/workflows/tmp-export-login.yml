@@ -52,6 +52,14 @@ jobs:
           nohup ./mihomo -d . -f cfg.yaml > mihomo.log 2>&1 &
           sleep 5
           curl -s -m 20 -x http://127.0.0.1:7890 -o /dev/null -w "proxy test %{http_code}\n" https://agent.minimax.io/ || true
+          grep -v -i "uuid\|password" mihomo.log | tail -15 | cut -c1-220 || true
+          python3 - <<'PY2'
+          import json,urllib.request,urllib.parse
+          for n in json.load(open('names.json')):
+              try: r=json.load(urllib.request.urlopen(f"http://127.0.0.1:9090/proxies/{urllib.parse.quote(n)}/delay?timeout=6000&url=https%3A%2F%2Fwww.gstatic.com%2Fgenerate_204",timeout=10))
+              except Exception as e: r=str(e)[:60]
+              print('delay',n,r)
+          PY2
 
       - name: Log in and write storage states
         shell: bash
