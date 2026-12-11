@@ -43,12 +43,15 @@ jobs:
           ps=d['proxies']
           names=[p['name'] for p in ps]
           cfg={'mixed-port':7890,'allow-lan':False,'mode':'global','log-level':'warning','external-controller':'127.0.0.1:9090','ipv6':False,
-               'dns':{'enable':True,'ipv6':False,'nameserver':['1.1.1.1','8.8.8.8']},
+               'dns':{'enable':True,'ipv6':False,'nameserver':['223.5.5.5','119.29.29.29','https://1.1.1.1/dns-query','8.8.8.8'],'proxy-server-nameserver':['223.5.5.5','119.29.29.29','https://dns.alidns.com/dns-query','https://1.1.1.1/dns-query']},
                'proxies':ps,'proxy-groups':[{'name':'GLOBAL','type':'select','proxies':names}],'rules':['MATCH,GLOBAL']}
           yaml.safe_dump(cfg,open('cfg.yaml','w'),allow_unicode=True)
           open('names.json','w').write(__import__('json').dumps(names,ensure_ascii=False))
           print(len(names),'nodes')
+          hs=sorted({p['server'] for p in ps}); open('hosts.txt','w').write('\n'.join(hs))
           PY
+          sudo apt-get install -y -qq dnsutils >/dev/null 2>&1 || true
+          for h in $(head -3 hosts.txt); do for ns in 1.1.1.1 8.8.8.8 223.5.5.5 119.29.29.29; do echo "dig $h @$ns: $(dig +short +time=3 +tries=1 $h @$ns | tr '\n' ' ')"; done; done
           nohup ./mihomo -d . -f cfg.yaml > mihomo.log 2>&1 &
           sleep 5
           curl -s -m 20 -x http://127.0.0.1:7890 -o /dev/null -w "proxy test %{http_code}\n" https://agent.minimax.io/ || true
