@@ -332,6 +332,38 @@ async function isLoggedOut(page) {
   return await loginControl.first().isVisible().catch(() => false);
 }
 
+const USER_MENU_TRIGGERS = [
+  '[data-testid="sidebar-user-menu-trigger"]',
+  '[data-testid="sidebar-user-menu-trigger-rail"]',
+];
+
+/** Close announcement modals (e.g. the M4 launch dialog) that sit over the page. */
+async function dismissOverlays(page) {
+  for (let i = 0; i < 3; i += 1) {
+    const dialog = page.locator('[role="dialog"], .ant-modal-wrap').filter({ visible: true }).first();
+    if (!await dialog.isVisible().catch(() => false)) return;
+    const close = dialog.locator('[aria-label="Close" i], [aria-label="close" i], .ant-modal-close, button:has(svg)').first();
+    if (await close.isVisible().catch(() => false)) await close.click({ timeout: 3_000 }).catch(() => {});
+    else await page.keyboard.press('Escape').catch(() => {});
+    await page.waitForTimeout(600);
+  }
+}
+
+/** Open the sidebar user menu; the app refreshes the check-in panel when it opens. */
+async function openUserMenu(page) {
+  for (const selector of USER_MENU_TRIGGERS) {
+    const trigger = page.locator(selector).first();
+    if (!await trigger.isVisible().catch(() => false)) continue;
+    await trigger.hover({ timeout: 5_000 }).catch(() => {});
+    await page.waitForTimeout(400);
+    if (await page.locator(MENU_ENTRY).first().isVisible().catch(() => false)) return true;
+    await trigger.click({ timeout: 5_000 }).catch(() => {});
+    await page.waitForTimeout(800);
+    if (await page.locator(MENU_ENTRY).first().isVisible().catch(() => false)) return true;
+  }
+  return false;
+}
+
 /**
  * The app opens the check-in card by itself when today is claimable. When it
  * does not, fall back to the sidebar user menu, whose "Daily check-in" entry
@@ -345,7 +377,9 @@ async function revealCheckInCard(page) {
 
   log('The check-in card did not open on its own; trying the sidebar user menu…');
   const entry = page.locator(MENU_ENTRY).first();
+  await dismissOverlays(page);
   const triggers = [
+    ...USER_MENU_TRIGGERS.map((selector) => page.locator(selector).first()),
     page.locator('aside img.rounded-full').last(),
     page.locator('img.rounded-full').last(),
     page.locator('aside [class*="cursor-pointer"]').last(),
@@ -407,7 +441,15 @@ async function tryCheckInOnce(browser, state, contextOptions) {
     }
     sessionValid = true;
 
-    await observer.waitForPanel(STATUS_TIMEOUT_MS);
+    // Since the 2026-12-11 "MiniMax Code" / M4 launch the app no longer fetches the
+    // check-in panel on load (a launch modal takes the popup slot). Opening the
+    // sidebar user menu calls refreshSigninPanel, which requests the status.
+    if (!await observer.waitForPanel(Math.min(STATUS_TIMEOUT_MS, 10_000))) {
+      log('No check-in status on load; dismissing pop-ups and opening the user menu…');
+      await dismissOverlays(page);
+      await openUserMenu(page);
+      await observer.waitForPanel(STATUS_TIMEOUT_MS);
+    }
     const { panel, panelError } = observer.state;
     if (!panel) {
       await saveScreenshot(page, 'panel-not-observed');
