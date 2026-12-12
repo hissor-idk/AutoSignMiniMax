@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T15:38:20.920Z",
-  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/48988048699",
+  "generatedAt": "2026-12-12T16:09:57.316Z",
+  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/48992494039",
   "title": "MiniMax Code daily check-in results",
   "accounts": [
     {
@@ -8,7 +8,7 @@
       "name": "422 155",
       "label": "422 155",
       "status": "failed",
-      "streak": 28,
+      "streak": 0,
       "lastCheckInDate": "2026-12-11",
       "checkInDates": [
         "2026-11-14",
@@ -43,14 +43,14 @@
       "currentPoints": 14744.89,
       "remainingCredits": 14744.89,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T15:36:41.141Z"
+      "finishedAt": "2026-12-12T16:08:30.294Z"
     },
     {
       "account": 2,
       "name": "leobunglee",
       "label": "leobunglee",
       "status": "failed",
-      "streak": 28,
+      "streak": 0,
       "lastCheckInDate": "2026-12-11",
       "checkInDates": [
         "2026-11-14",
@@ -85,7 +85,7 @@
       "currentPoints": 14600,
       "remainingCredits": 14600,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T15:36:52.473Z"
+      "finishedAt": "2026-12-12T16:08:18.315Z"
     },
     {
       "account": 3,
@@ -98,7 +98,7 @@
       "currentPoints": 400,
       "remainingCredits": 400,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T15:37:24.252Z"
+      "finishedAt": "2026-12-12T16:08:48.875Z"
     },
     {
       "account": 4,
@@ -111,7 +111,7 @@
       "currentPoints": 0,
       "remainingCredits": 0,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T15:37:17.996Z"
+      "finishedAt": "2026-12-12T16:09:05.431Z"
     },
     {
       "account": 5,
@@ -124,7 +124,7 @@
       "currentPoints": 400,
       "remainingCredits": 400,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T15:37:18.593Z"
+      "finishedAt": "2026-12-12T16:09:27.795Z"
     },
     {
       "account": 6,
@@ -137,7 +137,7 @@
       "currentPoints": 400,
       "remainingCredits": 400,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T15:37:51.849Z"
+      "finishedAt": "2026-12-12T16:09:08.736Z"
     },
     {
       "account": 7,
@@ -150,7 +150,7 @@
       "currentPoints": 400,
       "remainingCredits": 400,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T15:37:47.922Z"
+      "finishedAt": "2026-12-12T16:09:39.220Z"
     },
     {
       "account": 8,
@@ -163,7 +163,7 @@
       "currentPoints": 400,
       "remainingCredits": 400,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T15:38:07.215Z"
+      "finishedAt": "2026-12-12T16:09:36.637Z"
     },
     {
       "account": 9,
@@ -495,8 +495,8 @@
   "streakSource": "recorded_check_ins",
   "summary": {
     "recorded": 33,
-    "max": 28,
+    "max": 0,
     "min": 0,
-    "average": 1.7
+    "average": 0
   }
 }
