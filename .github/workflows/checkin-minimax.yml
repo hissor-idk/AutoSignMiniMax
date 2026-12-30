@@ -166,6 +166,8 @@ jobs:
       MINIMAX_STORAGE_STATE_B64: ${{ secrets[format('MINIMAX_STORAGE_STATE_B64_{0}', matrix.account)] }}
       MINIMAX_COOKIE: ${{ secrets[format('MINIMAX_COOKIE_{0}', matrix.account)] }}
       MINIMAX_ACCOUNT_NUMBER: ${{ matrix.account }}
+      # Site per account: MINIMAX_ORIGIN_N var, else MINIMAX_ORIGIN var, else the China site.
+      MINIMAX_ORIGIN: ${{ vars[format('MINIMAX_ORIGIN_{0}', matrix.account)] || vars.MINIMAX_ORIGIN || 'https://agent.minimax.cn' }}
       MINIMAX_MAX_RETRIES: '3'
       MINIMAX_SCREENSHOT_DIR: './screenshots'
       MINIMAX_RESULT_DIR: './artifacts'
