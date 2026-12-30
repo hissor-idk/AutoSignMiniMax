@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-12T16:09:57.316Z",
-  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/48992494039",
+  "generatedAt": "2026-12-30T16:21:08.689Z",
+  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/52784145138",
   "title": "MiniMax Code daily check-in results",
   "accounts": [
     {
       "account": 1,
-      "name": "422 155",
-      "label": "422 155",
-      "status": "failed",
-      "streak": 0,
-      "lastCheckInDate": "2026-12-11",
+      "name": "MiniMax0798",
+      "label": "MiniMax0798",
+      "status": "checked_in",
+      "streak": 1,
+      "lastCheckInDate": "2026-12-31",
       "checkInDates": [
         "2026-11-14",
         "2026-11-15",
@@ -38,18 +38,19 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-31"
       ],
-      "currentPoints": 14744.89,
-      "remainingCredits": 14744.89,
-      "siteStreak": null,
-      "finishedAt": "2026-12-12T16:08:30.294Z"
+      "currentPoints": 748.655,
+      "remainingCredits": 748.655,
+      "siteStreak": 1,
+      "finishedAt": "2026-12-30T16:20:51.196Z"
     },
     {
       "account": 2,
-      "name": "leobunglee",
-      "label": "leobunglee",
-      "status": "failed",
+      "name": "account-2",
+      "label": "account-2",
+      "status": "skipped",
       "streak": 0,
       "lastCheckInDate": "2026-12-11",
       "checkInDates": [
@@ -82,88 +83,88 @@
         "2026-12-10",
         "2026-12-11"
       ],
-      "currentPoints": 14600,
-      "remainingCredits": 14600,
+      "currentPoints": null,
+      "remainingCredits": null,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T16:08:18.315Z"
+      "finishedAt": null
     },
     {
       "account": 3,
-      "name": "toycoygoy",
-      "label": "toycoygoy",
-      "status": "failed",
+      "name": "account-3",
+      "label": "account-3",
+      "status": "skipped",
       "streak": 0,
       "lastCheckInDate": null,
       "checkInDates": [],
-      "currentPoints": 400,
-      "remainingCredits": 400,
+      "currentPoints": null,
+      "remainingCredits": null,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T16:08:48.875Z"
+      "finishedAt": null
     },
     {
       "account": 4,
-      "name": "amgstp",
-      "label": "amgstp",
-      "status": "failed",
+      "name": "account-4",
+      "label": "account-4",
+      "status": "skipped",
       "streak": 0,
       "lastCheckInDate": null,
       "checkInDates": [],
-      "currentPoints": 0,
-      "remainingCredits": 0,
+      "currentPoints": null,
+      "remainingCredits": null,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T16:09:05.431Z"
+      "finishedAt": null
     },
     {
       "account": 5,
-      "name": "Tempestidkbungle",
-      "label": "Tempestidkbungle",
-      "status": "failed",
+      "name": "account-5",
+      "label": "account-5",
+      "status": "skipped",
       "streak": 0,
       "lastCheckInDate": null,
       "checkInDates": [],
-      "currentPoints": 400,
-      "remainingCredits": 400,
+      "currentPoints": null,
+      "remainingCredits": null,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T16:09:27.795Z"
+      "finishedAt": null
     },
     {
       "account": 6,
-      "name": "Giff07561335896",
-      "label": "Giff07561335896",
-      "status": "failed",
+      "name": "account-6",
+      "label": "account-6",
+      "status": "skipped",
       "streak": 0,
       "lastCheckInDate": null,
       "checkInDates": [],
-      "currentPoints": 400,
-      "remainingCredits": 400,
+      "currentPoints": null,
+      "remainingCredits": null,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T16:09:08.736Z"
+      "finishedAt": null
     },
     {
       "account": 7,
-      "name": "skinny0204248032",
-      "label": "skinny0204248032",
-      "status": "failed",
+      "name": "account-7",
+      "label": "account-7",
+      "status": "skipped",
       "streak": 0,
       "lastCheckInDate": null,
       "checkInDates": [],
-      "currentPoints": 400,
-      "remainingCredits": 400,
+      "currentPoints": null,
+      "remainingCredits": null,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T16:09:39.220Z"
+      "finishedAt": null
     },
     {
       "account": 8,
-      "name": "3129317616li",
-      "label": "3129317616li",
-      "status": "failed",
+      "name": "account-8",
+      "label": "account-8",
+      "status": "skipped",
       "streak": 0,
       "lastCheckInDate": null,
       "checkInDates": [],
-      "currentPoints": 400,
-      "remainingCredits": 400,
+      "currentPoints": null,
+      "remainingCredits": null,
       "siteStreak": null,
-      "finishedAt": "2026-12-12T16:09:36.637Z"
+      "finishedAt": null
     },
     {
       "account": 9,
@@ -495,7 +496,7 @@
   "streakSource": "recorded_check_ins",
   "summary": {
     "recorded": 33,
-    "max": 0,
+    "max": 1,
     "min": 0,
     "average": 0
   }
