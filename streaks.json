@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T14:30:05.986Z",
-  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/52981629505",
+  "generatedAt": "2026-12-31T14:54:59.691Z",
+  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/52985476582",
   "title": "MiniMax Code daily check-in results",
   "accounts": [
     {
@@ -41,10 +41,10 @@
         "2026-12-11",
         "2026-12-31"
       ],
-      "currentPoints": 1148.655,
-      "remainingCredits": 1148.655,
+      "currentPoints": null,
+      "remainingCredits": null,
       "siteStreak": 2,
-      "finishedAt": "2026-12-31T14:27:57.977Z"
+      "finishedAt": "2026-12-31T14:54:42.916Z"
     },
     {
       "account": 2,
@@ -84,10 +84,10 @@
         "2026-12-11",
         "2026-12-31"
       ],
-      "currentPoints": null,
-      "remainingCredits": null,
+      "currentPoints": 400,
+      "remainingCredits": 400,
       "siteStreak": 1,
-      "finishedAt": "2026-12-31T14:28:33.431Z"
+      "finishedAt": "2026-12-31T14:54:23.168Z"
     },
     {
       "account": 3,
@@ -99,23 +99,25 @@
       "checkInDates": [
         "2026-12-31"
       ],
-      "currentPoints": 400,
-      "remainingCredits": 400,
+      "currentPoints": null,
+      "remainingCredits": null,
       "siteStreak": 1,
-      "finishedAt": "2026-12-31T14:29:52.591Z"
+      "finishedAt": "2026-12-31T14:54:38.270Z"
     },
     {
       "account": 4,
-      "name": "account-4",
-      "label": "account-4",
-      "status": "skipped",
-      "streak": 0,
-      "lastCheckInDate": null,
-      "checkInDates": [],
+      "name": "MiniMax178528",
+      "label": "MiniMax178528",
+      "status": "checked_in",
+      "streak": 1,
+      "lastCheckInDate": "2026-12-31",
+      "checkInDates": [
+        "2026-12-31"
+      ],
       "currentPoints": null,
       "remainingCredits": null,
-      "siteStreak": null,
-      "finishedAt": null
+      "siteStreak": 1,
+      "finishedAt": "2026-12-31T14:54:39.668Z"
     },
     {
       "account": 5,
