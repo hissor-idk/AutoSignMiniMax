@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T14:19:40.046Z",
-  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/52980373752",
+  "generatedAt": "2026-12-31T14:30:05.986Z",
+  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/52981629505",
   "title": "MiniMax Code daily check-in results",
   "accounts": [
     {
@@ -44,15 +44,15 @@
       "currentPoints": 1148.655,
       "remainingCredits": 1148.655,
       "siteStreak": 2,
-      "finishedAt": "2026-12-31T14:19:26.636Z"
+      "finishedAt": "2026-12-31T14:27:57.977Z"
     },
     {
       "account": 2,
-      "name": "account-2",
-      "label": "account-2",
-      "status": "skipped",
-      "streak": 0,
-      "lastCheckInDate": "2026-12-11",
+      "name": "MiniMax1300717",
+      "label": "MiniMax1300717",
+      "status": "checked_in",
+      "streak": 1,
+      "lastCheckInDate": "2026-12-31",
       "checkInDates": [
         "2026-11-14",
         "2026-11-15",
@@ -81,25 +81,28 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-31"
       ],
       "currentPoints": null,
       "remainingCredits": null,
-      "siteStreak": null,
-      "finishedAt": null
+      "siteStreak": 1,
+      "finishedAt": "2026-12-31T14:28:33.431Z"
     },
     {
       "account": 3,
-      "name": "account-3",
-      "label": "account-3",
-      "status": "skipped",
-      "streak": 0,
-      "lastCheckInDate": null,
-      "checkInDates": [],
-      "currentPoints": null,
-      "remainingCredits": null,
-      "siteStreak": null,
-      "finishedAt": null
+      "name": "MiniMax1321677",
+      "label": "MiniMax1321677",
+      "status": "checked_in",
+      "streak": 1,
+      "lastCheckInDate": "2026-12-31",
+      "checkInDates": [
+        "2026-12-31"
+      ],
+      "currentPoints": 400,
+      "remainingCredits": 400,
+      "siteStreak": 1,
+      "finishedAt": "2026-12-31T14:29:52.591Z"
     },
     {
       "account": 4,
@@ -498,6 +501,6 @@
     "recorded": 33,
     "max": 1,
     "min": 0,
-    "average": 0
+    "average": 0.1
   }
 }
