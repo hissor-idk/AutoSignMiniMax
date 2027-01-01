@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T02:13:00.615Z",
-  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/53071472492",
+  "generatedAt": "2027-01-01T04:20:43.892Z",
+  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/53087549941",
   "title": "MiniMax Code daily check-in results",
   "accounts": [
     {
@@ -42,10 +42,10 @@
         "2026-12-31",
         "2027-01-01"
       ],
-      "currentPoints": 1148.655,
-      "remainingCredits": 1148.655,
+      "currentPoints": 1548.655,
+      "remainingCredits": 1548.655,
       "siteStreak": 3,
-      "finishedAt": "2027-01-01T02:12:47.521Z"
+      "finishedAt": "2027-01-01T04:20:21.095Z"
     },
     {
       "account": 2,
@@ -89,7 +89,7 @@
       "currentPoints": 800,
       "remainingCredits": 800,
       "siteStreak": 2,
-      "finishedAt": "2027-01-01T02:12:35.863Z"
+      "finishedAt": "2027-01-01T04:20:19.333Z"
     },
     {
       "account": 3,
@@ -105,7 +105,7 @@
       "currentPoints": 800,
       "remainingCredits": 800,
       "siteStreak": 2,
-      "finishedAt": "2027-01-01T02:12:19.525Z"
+      "finishedAt": "2027-01-01T04:20:12.766Z"
     },
     {
       "account": 4,
@@ -121,20 +121,22 @@
       "currentPoints": 800,
       "remainingCredits": 800,
       "siteStreak": 2,
-      "finishedAt": "2027-01-01T02:12:22.115Z"
+      "finishedAt": "2027-01-01T04:20:29.009Z"
     },
     {
       "account": 5,
-      "name": "account-5",
-      "label": "account-5",
-      "status": "skipped",
-      "streak": 0,
-      "lastCheckInDate": null,
-      "checkInDates": [],
-      "currentPoints": null,
-      "remainingCredits": null,
-      "siteStreak": null,
-      "finishedAt": null
+      "name": "MiniMax18644",
+      "label": "MiniMax18644",
+      "status": "checked_in",
+      "streak": 1,
+      "lastCheckInDate": "2027-01-01",
+      "checkInDates": [
+        "2027-01-01"
+      ],
+      "currentPoints": 400,
+      "remainingCredits": 400,
+      "siteStreak": 1,
+      "finishedAt": "2027-01-01T04:19:56.110Z"
     },
     {
       "account": 6,
@@ -507,6 +509,6 @@
     "recorded": 33,
     "max": 2,
     "min": 0,
-    "average": 0.2
+    "average": 0.3
   }
 }
