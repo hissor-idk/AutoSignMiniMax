@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T14:15:27.561Z",
-  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/53144807856",
+  "generatedAt": "2027-01-02T01:59:55.634Z",
+  "runUrl": "https://github.com/hissor-idk/AutoSignMiniMax/actions/runs/53231780266",
   "title": "MiniMax Code daily check-in results",
   "accounts": [
     {
@@ -8,8 +8,8 @@
       "name": "MiniMax0798",
       "label": "MiniMax0798",
       "status": "checked_in",
-      "streak": 2,
-      "lastCheckInDate": "2027-01-01",
+      "streak": 3,
+      "lastCheckInDate": "2027-01-02",
       "checkInDates": [
         "2026-11-14",
         "2026-11-15",
@@ -40,20 +40,21 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
-      "currentPoints": 1548.655,
-      "remainingCredits": 1548.655,
-      "siteStreak": 3,
-      "finishedAt": "2027-01-01T14:14:46.671Z"
+      "currentPoints": 2548.655,
+      "remainingCredits": 2548.655,
+      "siteStreak": 4,
+      "finishedAt": "2027-01-02T01:59:01.294Z"
     },
     {
       "account": 2,
       "name": "MiniMax1300717",
       "label": "MiniMax1300717",
       "status": "checked_in",
-      "streak": 2,
-      "lastCheckInDate": "2027-01-01",
+      "streak": 3,
+      "lastCheckInDate": "2027-01-02",
       "checkInDates": [
         "2026-11-14",
         "2026-11-15",
@@ -84,59 +85,63 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
-      "currentPoints": 800,
-      "remainingCredits": 800,
-      "siteStreak": 2,
-      "finishedAt": "2027-01-01T14:14:53.639Z"
+      "currentPoints": 1200,
+      "remainingCredits": 1200,
+      "siteStreak": 3,
+      "finishedAt": "2027-01-02T01:59:03.282Z"
     },
     {
       "account": 3,
       "name": "MiniMax1321677",
       "label": "MiniMax1321677",
       "status": "checked_in",
-      "streak": 2,
-      "lastCheckInDate": "2027-01-01",
+      "streak": 3,
+      "lastCheckInDate": "2027-01-02",
       "checkInDates": [
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
-      "currentPoints": 800,
-      "remainingCredits": 800,
-      "siteStreak": 2,
-      "finishedAt": "2027-01-01T14:14:51.984Z"
+      "currentPoints": 1200,
+      "remainingCredits": 1200,
+      "siteStreak": 3,
+      "finishedAt": "2027-01-02T01:59:13.138Z"
     },
     {
       "account": 4,
       "name": "MiniMax178528",
       "label": "MiniMax178528",
       "status": "checked_in",
-      "streak": 2,
-      "lastCheckInDate": "2027-01-01",
+      "streak": 3,
+      "lastCheckInDate": "2027-01-02",
       "checkInDates": [
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
-      "currentPoints": 800,
-      "remainingCredits": 800,
-      "siteStreak": 2,
-      "finishedAt": "2027-01-01T14:15:00.293Z"
+      "currentPoints": 1200,
+      "remainingCredits": 1200,
+      "siteStreak": 3,
+      "finishedAt": "2027-01-02T01:59:39.029Z"
     },
     {
       "account": 5,
       "name": "MiniMax18644",
       "label": "MiniMax18644",
       "status": "checked_in",
-      "streak": 1,
-      "lastCheckInDate": "2027-01-01",
+      "streak": 2,
+      "lastCheckInDate": "2027-01-02",
       "checkInDates": [
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
-      "currentPoints": 400,
-      "remainingCredits": 400,
-      "siteStreak": 1,
-      "finishedAt": "2027-01-01T14:15:09.187Z"
+      "currentPoints": 800,
+      "remainingCredits": 800,
+      "siteStreak": 2,
+      "finishedAt": "2027-01-02T01:59:28.351Z"
     },
     {
       "account": 6,
@@ -507,8 +512,8 @@
   "streakSource": "recorded_check_ins",
   "summary": {
     "recorded": 33,
-    "max": 2,
+    "max": 3,
     "min": 0,
-    "average": 0.3
+    "average": 0.4
   }
 }
